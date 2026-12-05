@@ -1,0 +1,1 @@
+const b=document.querySelector("#buscar-concepto"); const norm=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase(); b.addEventListener("input",()=>{let n=0;document.querySelectorAll(".concepto").forEach(x=>{x.hidden=!norm(x.textContent).includes(norm(b.value));if(!x.hidden)n++});document.querySelector("#conteo-conceptos").textContent=n+" entradas"});
