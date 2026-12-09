@@ -1,5 +1,14 @@
-WEB-10 · Primera edición integral experimental. Extraiga todo y abra index.html. No publicar sin aprobación. Datos sintéticos; sin conexión al núcleo privado.
-ZIP de origen íntegro; 12 HTML y 6 JavaScript comprobados estáticamente.
-Enlaces estáticos a archivos locales existentes; sintaxis JavaScript correcta.
-Pruebas de navegador bloqueadas por política del entorno (ERR_BLOCKED_BY_ADMINISTRATOR).
-Pendientes: interacción, accesibilidad, enlaces dinámicos, cotejo sexta edición y autorización editorial.
+Observatorio Permanente · MIAC · Monitor Integral Morelos
+
+Vista previa local en Windows
+Use «Extraer todo» y abra index.html en su navegador desde la carpeta extraída.
+Mantenga juntos los archivos HTML, CSS, JavaScript y PNG.
+
+GitHub Pages
+El repositorio Monitor-MIAC-Morelos ya contiene los archivos extraídos en main.
+Para una carga manual, seleccione los archivos extraídos en la raíz, sin el ZIP
+ni una carpeta adicional. El flujo existente publica desde la raíz con GitHub Actions.
+
+El Boletín núm. 1 conserva su condición de versión para revisión. Las fichas
+de demostración conservan sus avisos. manifest.json registra SHA-256 de los
+archivos del paquete, excepto del propio manifiesto.
